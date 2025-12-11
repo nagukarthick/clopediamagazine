@@ -1,0 +1,108 @@
+@media (max-width: 1200px) {
+  .logoprojects {
+    flex: 0 0 30%;
+  }
+  .navlinks {
+    display: flex;
+    gap: 20px;
+    flex: 0 0 70%;
+  }
+}
+@media (max-width: 991px) {
+  .btn-mob-nav {
+    display: block;
+    margin-left: 32px;
+  }
+  .main-nav {
+    top: 0;
+    left: 0;
+    position: absolute;
+    display: flex;
+    height: 40vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(231, 231, 240);
+    display: block;
+    transition: all 0.1s;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .navlinks {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+  }
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+  }
+  .nav-open .icon-mob-nav[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-open .icon-mob-nav[name="menu-outline"] {
+    display: none;
+  }
+  .logoprojects {
+    flex: 0 0 70%;
+  }
+
+  .carousal {
+    width: 700px;
+    height: 40vh;
+  }
+}
+@media (max-width: 768px) {
+  .carousal {
+    width: 500px;
+    height: 30vh;
+  }
+}
+@media (max-width: 550px) {
+  .carousal {
+    width: 400px;
+    height: 30vh;
+  }
+  .js {
+    background-color: #9775fa;
+    border-radius: 50%;
+    padding: 12px 10px;
+    color: white;
+    font-size: 14px;
+  }
+  .logoprojects p {
+    font-size: 20px;
+    margin-left: 24px;
+  }
+  .btn {
+    padding: 8px 10px;
+    border-radius: 2px;
+    letter-spacing: 1.3px;
+    background-color: #9775fa;
+    color: white;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    margin-left: 42px;
+  }
+  .icon-mob-nav {
+    height: 32px;
+    width: 32px;
+  }
+  .btn-mob-nav {
+    display: block;
+    margin-left: 12px;
+  }
+  .log {
+    transform: translate(0%, 20%);
+    z-index: 1000;
+    display: none;
+    width: 65%;
+    height: 30vh;
+    position: fixed;
+    background-color: white;
+  }
+}
